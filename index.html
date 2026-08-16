@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة إنشاء الحلول البرمجية والهندسية الكبرى</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #030508; color: #f3f4f6; overflow-x: hidden; }
+        .glass-nav { background: rgba(3, 5, 8, 0.9); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .hero-bg { background: radial-gradient(circle at 50% 30%, rgba(0, 242, 254, 0.12) 0%, rgba(79, 172, 254, 0.03) 40%, transparent 70%); }
+        .card-custom { background: rgba(13, 17, 28, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.06); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-custom:hover { transform: translateY(-8px); border-color: rgba(0, 242, 254, 0.5); box-shadow: 0 20px 40px -15px rgba(0, 242, 254, 0.25); }
+        .btn-glow { background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%); color: #030508; transition: all 0.3s ease; }
+        .btn-glow:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(0, 242, 254, 0.6); }
+        .text-gradient { background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #a855f7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        /* Scrollbar styling */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #030508; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #00f2fe; }
+    </style>
+</head>
+<body class="bg-[#030508] text-gray-100">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <a href="index.html" class="text-2xl md:text-3xl font-black tracking-wider flex items-center gap-3">
+                <span class="text-gradient">شركة إنشاء</span>
+                <span class="text-xs uppercase px-2.5 py-1 bg-[#00f2fe]/10 text-[#00f2fe] rounded-lg border border-[#00f2fe]/30 font-bold">Enterprise</span>
+            </a>
+            <nav class="hidden lg:flex items-center gap-10 font-bold text-base">
+                <a href="index.html" class="text-[#00f2fe] transition-colors">الرئيسية</a>
+                <a href="services.html" class="hover:text-[#00f2fe] transition-colors">الخدمات</a>
+                <a href="goals.html" class="hover:text-[#00f2fe] transition-colors">أهدافنا ورؤيتنا</a>
+                <a href="contact.html" class="hover:text-[#00f2fe] transition-colors">اتصل بنا</a>
+            </nav>
+            <div>
+                <a href="contact.html" class="btn-glow px-7 py-3 rounded-xl font-black shadow-lg hidden sm:inline-block">ابدأ مشروعك الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-32 pb-20 px-6 hero-bg">
+        <div class="max-w-5xl mx-auto text-center z-10">
+            <div class="inline-flex items-center gap-2 py-2 px-5 rounded-full bg-blue-500/10 border border-blue-500/30 text-[#00f2fe] text-sm font-bold mb-8 animate-pulse">
+                <i class="fa-solid fa-award"></i> خبرة عقد كامل من التميز الهندسي والبرمجي
+            </div>
+            <h1 class="text-4xl md:text-7xl font-black tracking-tight mb-8 leading-[1.2]">
+                هندسة المستقبل الرقمي لـ <span class="text-gradient">الشركات الكبرى</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-12 leading-relaxed">
+                في شركة إنشاء، ندمج دقة الهندسة البرمجية مع ابتكار التصميم الجرافيكي لنبني لك بيئة رقمية متكاملة تنافس أكبر المؤسسات العالمية. منصات متعددة الصفحات (MPA) فائقة الأمان والسرعة.
+            </p>
+            <div class="flex flex-wrap justify-center gap-5">
+                <a href="services.html" class="btn-glow px-9 py-4 rounded-xl font-bold text-lg shadow-2xl">استكشف خدماتنا الهندسية</a>
+                <a href="goals.html" class="bg-gray-900/80 hover:bg-gray-800 border border-gray-700 px-9 py-4 rounded-xl font-bold text-lg transition-all">اكتشف أهدافنا ورؤيتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Statistics Bar (Company Scale) -->
+    <section class="border-y border-white/10 bg-[#070b14]/50 py-12 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-[#00f2fe] mb-2">+10</h3>
+                <p class="text-gray-400 font-semibold">سنوات من الخبرة الريادية</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-[#00f2fe] mb-2">+250</h3>
+                <p class="text-gray-400 font-semibold">مشروع مؤسسي تم إطلاقه</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-[#00f2fe] mb-2">99.9%</h3>
+                <p class="text-gray-400 font-semibold">معدل كفاءة الأداء وسرعة التحميل</p>
+            </div>
+            <div>
+                <h3 class="text-4xl md:text-5xl font-black text-[#00f2fe] mb-2">24/7</h3>
+                <p class="text-gray-400 font-semibold">دعم فني استراتيجي متواصل</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About / Deep Philosophy Section -->
+    <section class="py-28 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-[#00f2fe] font-bold uppercase tracking-widest text-sm block mb-4">// فلسفة العمل المؤسسي</span>
+                <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight">لماذا تتربع <span class="text-gradient">شركة إنشاء</span> على قمة الحلول الرقمية؟</h2>
+                <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                    نؤمن تماماً أن البرمجة ليست مجرد أسطر أكواد صامتة، والتصميم ليس مجرد ألوان عشوائية؛ بل هما "معمار رقمي متكامل" يحدد هوية شركتك وقدرتها على الهيمنة في السوق. نحن نصمم لك أنظمة ويب قوية تعتمد على بنية MPA تضمن لك استقراراً تاماً وتجربة مستخدم مذهلة لا تُنسى.
+                </p>
+                <ul class="space-y-4 text-gray-300 font-semibold mb-8">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#00f2fe]"></i> هندسة برمجية متطورة قابلة للتوسع والتطوير المستمر.</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#00f2fe]"></i> هويات بصرية مخصصة تعكس فخامة وقوة علامتك التجارية.</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-[#00f2fe]"></i> حماية أمنية صارمة وتوافق مع أحدث معايير محركات البحث (SEO).</li>
+                </ul>
+                <a href="goals.html" class="inline-flex items-center gap-3 text-[#00f2fe] font-bold text-lg hover:underline">
+                    تعرف أكثر على أهدافنا ورؤيتنا المستقبلية <i class="fa-solid fa-arrow-left"></i>
+                </a>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-1.5 bg-gradient-to-r from-[#00f2fe] to-[#a855f7] rounded-3xl blur-xl opacity-30 animate-pulse"></div>
+                <div class="relative card-custom p-8 md:p-12 rounded-3xl space-y-6">
+                    <div class="w-16 h-16 bg-[#00f2fe]/10 rounded-2xl flex items-center justify-center text-[#00f2fe] text-3xl">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">بنية تحتية رقمية صلبة</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        نستخدم أحدث تقنيات الويب المتقدمة لضمان استجابة فورية، وتقليل زمن التحميل لأجزاء من الثانية، مما يمنح عملاءك تجربة تصفح تضاهي أكبر المنصات العالمية مثل أبل ومايكروسوفت.
+                    </p>
+                    <div class="pt-4 border-t border-white/10 flex justify-between items-center text-sm text-gray-400 font-semibold">
+                        <span>معايير الأداء العالمي</span>
+                        <span class="text-[#00f2fe]">معتمدة 100%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Interactive Core Services Preview -->
+    <section class="py-28 px-6 bg-[#070b14]/30 border-y border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-[#00f2fe] font-bold uppercase tracking-widest text-sm block mb-3">// قطاعات العمل والخبرة</span>
+                <h2 class="text-3xl md:text-5xl font-black mb-6">ماذا نقدم لك في <span class="text-gradient">شركة إنشاء</span>؟</h2>
+                <p class="text-gray-400 text-lg">حلول متكاملة مصممة خصيصاً للشركات التي لا تقبل إلا بالصدارة والتميز المطلق.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-custom p-10 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-[#00f2fe]/10 rounded-2xl flex items-center justify-center text-[#00f2fe] text-3xl mb-8">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">هندسة وتطوير الويب (MPA)</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6">
+                            بناء مواقع متعددة الصفحات معقدة، منظمة، وآمنة تماماً، مصممة بأعلى كفاءة برمجية لتدعم أعمالك الضخمة وتضمن استمرارية بلا توقف.
+                        </p>
+                    </div>
+                    <a href="services.html" class="text-[#00f2fe] font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                        تفاصيل الخدمة <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="card-custom p-10 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-[#00f2fe]/10 rounded-2xl flex items-center justify-center text-[#00f2fe] text-3xl mb-8">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">التصميم الجرافيكي والهويات</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6">
+                            نبتكر لك هويات بصرية جذابة، واجهات مستخدم فريدة (UI/UX)، وتصاميم فنية تدمج الفن بالتقنية الحديثة لتترك بصمة لا تُحس في عقول عملائك.
+                        </p>
+                    </div>
+                    <a href="services.html" class="text-[#00f2fe] font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                        تفاصيل الخدمة <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="card-custom p-10 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-16 h-16 bg-[#00f2fe]/10 rounded-2xl flex items-center justify-center text-[#00f2fe] text-3xl mb-8">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">الاستشارات والتحول الرقمي</h3>
+                        <p class="text-gray-400 leading-relaxed mb-6">
+                            نرافقك بخبرتنا الممتدة لعشر سنوات لوضع الاستراتيجيات التقنية الدقيقة، تحسين أداء أنظمتك، ومضاعفة أرباحك الرقمية بأمان تام.
+                        </p>
+                    </div>
+                    <a href="services.html" class="text-[#00f2fe] font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                        تفاصيل الخدمة <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Detailed Interactive Workflow Section -->
+    <section class="py-28 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-20">
+            <span class="text-[#00f2fe] font-bold uppercase tracking-widest text-sm block mb-3">// منهجية العمل الاحترافية</span>
+            <h2 class="text-3xl md:text-5xl font-black mb-6">كيف نحول فكرتك إلى <span class="text-gradient">صرح رقمي عملاق</span>؟</h2>
+            <p class="text-gray-400 text-lg">خطوات مدروسة بعناية دقيقة تضمن تسليم مشاريع الشركات الكبرى بأعلى معايير الجودة العالمية.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="card-custom p-8 rounded-2xl relative">
+                <span class="absolute top-6 left-6 text-3xl font-black text-white/10">01</span>
+                <div class="text-[#00f2fe] text-2xl mb-4"><i class="fa-solid fa-comments"></i></div>
+                <h4 class="text-xl font-bold mb-3">التحليل والاستراتيجية</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">نجلس معك لدراسة متطلبات شركتك وأهدافك بعمق لضمان هندسة حل تقني دقيق ومتكامل.</p>
+            </div>
+            <div class="card-custom p-8 rounded-2xl relative">
+                <span class="absolute top-6 left-6 text-3xl font-black text-white/10">02</span>
+                <div class="text-[#00f2fe] text-2xl mb-4"><i class="fa-solid fa-pen-ruler"></i></div>
+                <h4 class="text-xl font-bold mb-3">التصميم المعماري والبصري</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">نبتكر الواجهات البصرية ونرسم خريطة الموقع الهيكلية بنظام MPA لتجربة تصفح سلسة ومنظمة.</p>
+            </div>
+            <div class="card-custom p-8 rounded-2xl relative">
+                <span class="absolute top-6 left-6 text-3xl font-black text-white/10">03</span>
+                <div class="text-[#00f2fe] text-2xl mb-4"><i class="fa-solid fa-code-merge"></i></div>
+                <h4 class="text-xl font-bold mb-3">التطوير والبرمجة</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">نكتب الأكواد البرمجية بأعلى معايير الأمان والسرعة مع تفاعلات وأنيميشنز تخطف الأنظار.</p>
+            </div>
+            <div class="card-custom p-8 rounded-2xl relative">
+                <span class="absolute top-6 left-6 text-3xl font-black text-white/10">04</span>
+                <div class="text-[#00f2fe] text-2xl mb-4"><i class="fa-solid fa-rocket"></i></div>
+                <h4 class="text-xl font-bold mb-3">الإطلاق والدعم المستمر</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">نطلق المشروع رسمياً ونقدم لك الدعم الاستراتيجي والفني لضمان استقرار ونجاح عملك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="border-t border-white/10 bg-[#030508] py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
+            <div>
+                <a href="index.html" class="text-2xl font-black text-gradient block mb-3">شركة إنشاء</a>
+                <p class="text-gray-400 text-sm">الرواد في هندسة مواقع الويب الكبرى والتصميم الجرافيكي المتقدم بخبرة 10 سنوات.</p>
+            </div>
+            <div class="flex justify-center gap-8 font-bold text-sm text-gray-300">
+                <a href="index.html" class="hover:text-[#00f2fe] transition">الرئيسية</a>
+                <a href="services.html" class="hover:text-[#00f2fe] transition">الخدمات</a>
+                <a href="goals.html" class="hover:text-[#00f2fe] transition">أهدافنا</a>
+                <a href="contact.html" class="hover:text-[#00f2fe] transition">اتصل بنا</a>
+            </div>
+            <div class="text-left text-gray-500 text-sm">
+                <p>© 2026 شركة إنشاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

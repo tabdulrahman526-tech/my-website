@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | شركة إنشاء</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #030508; color: #f3f4f6; overflow-x: hidden; }
+        .glass-nav { background: rgba(3, 5, 8, 0.9); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .hero-bg { background: radial-gradient(circle at 50% 30%, rgba(0, 242, 254, 0.12) 0%, rgba(79, 172, 254, 0.03) 40%, transparent 70%); }
+        .card-custom { background: rgba(13, 17, 28, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.06); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-custom:hover { border-color: rgba(0, 242, 254, 0.5); box-shadow: 0 20px 40px -15px rgba(0, 242, 254, 0.25); }
+        .btn-glow { background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%); color: #030508; transition: all 0.3s ease; }
+        .btn-glow:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(0, 242, 254, 0.6); }
+        .text-gradient { background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #a855f7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        input, textarea, select { background: rgba(3, 5, 8, 0.6) !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; color: #fff !important; }
+        input:focus, textarea:focus, select:focus { border-color: #00f2fe !important; outline: none; box-shadow: 0 0 15px rgba(0, 242, 254, 0.3); }
+        option { background-color: #0d111c; color: #fff; }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #030508; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #00f2fe; }
+    </style>
+</head>
+<body class="bg-[#030508] text-gray-100">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <a href="index.html" class="text-2xl md:text-3xl font-black tracking-wider flex items-center gap-3">
+                <span class="text-gradient">شركة إنشاء</span>
+                <span class="text-xs uppercase px-2.5 py-1 bg-[#00f2fe]/10 text-[#00f2fe] rounded-lg border border-[#00f2fe]/30 font-bold">Enterprise</span>
+            </a>
+            <nav class="hidden lg:flex items-center gap-10 font-bold text-base">
+                <a href="index.html" class="hover:text-[#00f2fe] transition-colors">الرئيسية</a>
+                <a href="services.html" class="hover:text-[#00f2fe] transition-colors">الخدمات</a>
+                <a href="goals.html" class="hover:text-[#00f2fe] transition-colors">أهدافنا ورؤيتنا</a>
+                <a href="contact.html" class="text-[#00f2fe] transition-colors">اتصل بنا</a>
+            </nav>
+            <div>
+                <a href="contact.html" class="btn-glow px-7 py-3 rounded-xl font-black shadow-lg hidden sm:inline-block">ابدأ مشروعك الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="pt-40 pb-20 px-6 hero-bg text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="text-[#00f2fe] font-bold uppercase tracking-widest text-sm block mb-4">// تواصل مباشر ومخصص</span>
+            <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight">
+                ابدأ رحلة نجاحك الرقمي مع <span class="text-gradient">شركة إنشاء</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl leading-relaxed">
+                فريقنا الهندسي والبرمجي جاهز لدراسة مشروعك بدقة واختيار الخدمة الأنسب لتحقيق أهدافك التجارية بأعلى معايير الجودة.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info Section -->
+    <section class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <!-- Contact Info Sidebar -->
+            <div class="space-y-6">
+                <div class="card-custom p-8 rounded-3xl space-y-6">
+                    <h3 class="text-2xl font-bold mb-4">قنوات التواصل المؤسسي</h3>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#00f2fe]/10 rounded-xl flex items-center justify-center text-[#00f2fe] text-xl shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-200">المقر الرئيسي</h4>
+                            <p class="text-gray-400 text-sm mt-1">سلطنة عمان</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#00f2fe]/10 rounded-xl flex items-center justify-center text-[#00f2fe] text-xl shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-200">رقم الهاتف / واتساب</h4>
+                            <p class="text-gray-400 text-sm mt-1">+968 78241181</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#00f2fe]/10 rounded-xl flex items-center justify-center text-[#00f2fe] text-xl shrink-0">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-200">البريد الإلكتروني الرسمي</h4>
+                            <p class="text-gray-400 text-sm mt-1">t.abdulrahman526@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extra Trust Card -->
+                <div class="card-custom p-8 rounded-3xl space-y-4">
+                    <div class="text-[#00f2fe] text-2xl"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h4 class="text-lg font-bold">سرية تامة وأمان مطلق</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">جميع البيانات والاستفسارات محمية بالكامل وتخضع لأعلى معايير الأمان.</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="lg:col-span-2">
+                <div class="card-custom p-8 md:p-12 rounded-3xl">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-2xl font-bold">استمارة طلب الخدمة المخصصة</h3>
+                        <span id="selected-notice" class="text-xs bg-[#00f2fe]/10 text-[#00f2fe] px-3 py-1.5 rounded-lg border border-[#00f2fe]/30 font-bold hidden">تم اختيار الخدمة تلقائياً</span>
+                    </div>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">الاسم الكامل / ممثل الشركة</label>
+                                <input type="text" placeholder="أدخل اسمك هنا..." class="w-full p-4 rounded-xl text-sm" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">البريد الإلكتروني للعمل</label>
+                                <input type="email" value="t.abdulrahman526@gmail.com" class="w-full p-4 rounded-xl text-sm" required>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">رقم الهاتف / واتساب</label>
+                                <input type="text" value="+968 78241181" class="w-full p-4 rounded-xl text-sm" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-300">اختر الخدمة المطلوبة</label>
+                                <select id="service-select" class="w-full p-4 rounded-xl text-sm font-bold">
+                                    <option value="" disabled selected>-- حدد الخدمة المرغوبة --</option>
+                                    <option value="web">هندسة وتطوير الويب (MPA)</option>
+                                    <option value="design">التصميم الجرافيكي والهويات البصرية</option>
+                                    <option value="consulting">الاستشارات والتحول الرقمي للشركات</option>
+                                    <option value="speed">تحسين السرعة والأداء الشامل</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-300">تفاصيل المشروع أو متطلباتك الخاصة</label>
+                            <textarea rows="6" placeholder="اكتب وصفاً مفصلاً لطبيعة عملك والمتطلبات التقنية..." class="w-full p-4 rounded-xl text-sm" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-glow w-full py-4 rounded-xl font-black text-lg shadow-xl cursor-pointer">إرسال الطلب عبر الواتساب</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-6 max-w-5xl mx-auto border-t border-white/5">
+        <div class="text-center mb-16">
+            <span class="text-[#00f2fe] font-bold uppercase tracking-widest text-sm block mb-3">// الأسئلة الشائعة</span>
+            <h2 class="text-3xl font-black">كل ما تحتاجه لمعرفته حول خدماتنا</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card-custom p-6 rounded-2xl">
+                <h4 class="font-bold text-lg mb-2 text-[#00f2fe]">كم تستغرق مدة تنفيذ المشاريع؟</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">تختلف المدة حسب حجم ومتطلبات المشروع، مع الالتزام التام بالجداول الزمنية المحددة بدقة.</p>
+            </div>
+            <div class="card-custom p-6 rounded-2xl">
+                <h4 class="font-bold text-lg mb-2 text-[#00f2fe]">هل تتوفر صيانة ودعم فني بعد التسليم؟</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">نعم، نقدم الدعم الفني والمتابعة لضمان استقرار وأمان أعمالك بشكل دائم.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#030508] py-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
+            <div>
+                <a href="index.html" class="text-2xl font-black text-gradient block mb-3">شركة إنشاء</a>
+                <p class="text-gray-400 text-sm">الرواد في هندسة مواقع الويب والتصميم الجرافيكي بخبرة 5 سنوات.</p>
+            </div>
+            <div class="flex justify-center gap-8 font-bold text-sm text-gray-300">
+                <a href="index.html" class="hover:text-[#00f2fe] transition">الرئيسية</a>
+                <a href="services.html" class="hover:text-[#00f2fe] transition">الخدمات</a>
+                <a href="goals.html" class="hover:text-[#00f2fe] transition">أهدافنا</a>
+                <a href="contact.html" class="hover:text-[#00f2fe] transition">اتصل بنا</a>
+            </div>
+            <div class="text-left text-gray-500 text-sm">
+                <p>© 2026 شركة إنشاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript to Handle Service Selection & WhatsApp Redirection -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const serviceKey = urlParams.get('service');
+            if (serviceKey) {
+                const selectElement = document.getElementById('service-select');
+                const noticeElement = document.getElementById('selected-notice');
+                if (selectElement) {
+                    selectElement.value = serviceKey;
+                    if (selectElement.value && noticeElement) {
+                        noticeElement.classList.remove('hidden');
+                    }
+                }
+            }
+
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    const inputs = form.querySelectorAll('input');
+                    const name = inputs[0].value;
+                    const email = inputs[1].value;
+                    const phone = inputs[2].value;
+                    const selectElement = document.getElementById('service-select');
+                    const serviceName = selectElement.options[selectElement.selectedIndex].text;
+                    const message = form.querySelector('textarea').value;
+
+                    const text = `طلب خدمة جديد من الموقع:\n\n` +
+                                 `👤 الاسم: ${name}\n` +
+                                 `📧 البريد: ${email}\n` +
+                                 `📱 الهاتف: ${phone}\n` +
+                                 `🛠️ الخدمة: ${serviceName}\n` +
+                                 `💬 التفاصيل: ${message}`;
+
+                    const whatsappNumber = "96878241181";
+                    const encodedText = encodeURIComponent(text);
+                    window.open(`https://wa.me/${whatsappNumber}?text=${encodedText}`, '_blank');
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
